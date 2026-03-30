@@ -4,6 +4,8 @@ Projeto prático de engenharia de dados para extrair, transformar e carregar (ET
 
 O objetivo do pipeline é eliminar atualizações manuais de planilhas e garantir que dashboards e relatórios utilizem dados confiáveis, atualizados e centralizados.
 
+<img width="1280" height="714" alt="image" src="https://github.com/user-attachments/assets/df46d18d-80c0-4dab-9655-e2fc82340bea" />
+
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
